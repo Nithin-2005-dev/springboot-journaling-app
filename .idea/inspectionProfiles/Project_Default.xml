@@ -1,0 +1,44 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="VulnerableLibrariesLocal" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="isIgnoringEnabled" value="true" />
+      <option name="ignoredModules">
+        <list>
+          <option value="journalApp" />
+          <option value="journalApp" />
+          <option value="journalApp" />
+          <option value="journalApp" />
+          <option value="journalApp" />
+          <option value="journalApp" />
+          <option value="journalApp" />
+          <option value="journalApp" />
+        </list>
+      </option>
+      <option name="ignoredPackages">
+        <list>
+          <option value="ch.qos.logback:logback-classic:1.2.12" />
+          <option value="com.jayway.jsonpath:json-path:2.7.0" />
+          <option value="org.apache.commons:commons-lang3:3.12.0" />
+          <option value="org.assertj:assertj-core:3.22.0" />
+          <option value="org.xmlunit:xmlunit-core:2.9.1" />
+          <option value="ch.qos.logback:logback-core:1.2.12" />
+          <option value="com.fasterxml.jackson.core:jackson-core:2.13.5" />
+          <option value="org.apache.tomcat.embed:tomcat-embed-core:9.0.80" />
+        </list>
+      </option>
+      <option name="ignoredReasons">
+        <list>
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="In progress" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
